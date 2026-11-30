@@ -4,7 +4,7 @@ import PageShell from "@/components/ui/PageShell"
 import Title from "@/components/ui/Title"
 import Hl from "@/components/ui/Hl"
 import Eyebrow from "@/components/ui/Eyebrow"
-import { PROCESSORS, RETENTION } from "@/lib/subscription"
+import { PROCESSORS } from "@/lib/subscription"
 
 export const revalidate = 604800
 
@@ -48,11 +48,6 @@ export default function ConfidentialitePage() {
           </p>
         </Block>
 
-        <Block id="briefing" title="Le briefing par email">
-          <p>Si vous vous inscrivez, nous enregistrons : votre <strong>email</strong>, votre <strong>prénom</strong> s&apos;il est renseigné (il est facultatif), vos <strong>villes</strong>, les dates d&apos;inscription et de confirmation, votre choix « bêta-testeur » et un jeton aléatoire qui sert de lien personnel vers votre profil.</p>
-          <p><strong>Pourquoi :</strong> vous envoyer le briefing que vous avez demandé. <strong>Base légale :</strong> votre consentement (case à cocher, puis confirmation par email).</p>
-          <p><strong>Combien de temps :</strong> {RETENTION.long}</p>
-        </Block>
 
         <Block id="contact" title="Le formulaire de contact">
           <p>Votre nom, votre email et votre message nous sont transmis par email (via Resend) pour que nous puissions vous répondre. Ils ne sont pas enregistrés sur le site. Ils restent dans notre boîte de réception : aucun effacement automatique n&apos;est programmé, et vous pouvez demander leur suppression à tout moment.</p>
@@ -83,7 +78,6 @@ export default function ConfidentialitePage() {
         <Block id="prestataires" title="Nos prestataires">
           <ul className="list-disc pl-5">
             <li>{PROCESSORS.resend}</li>
-            <li>{PROCESSORS.neon}</li>
             <li>{PROCESSORS.vercel} Ses journaux techniques (dont les adresses IP) servent à la sécurité et au bon fonctionnement du site. Transfert encadré par le Data Privacy Framework UE–États-Unis.</li>
           </ul>
           <p>Aucune donnée n&apos;est vendue ni louée.</p>
@@ -92,14 +86,13 @@ export default function ConfidentialitePage() {
         <Block id="droits" title="Vos droits">
           <p>Vous pouvez accéder à vos données, les corriger, les exporter, retirer votre consentement ou les faire effacer.</p>
           <ul className="list-disc pl-5">
-            <li><strong>Depuis votre profil</strong> (lien en bas de chaque briefing) : modifier votre prénom, retirer une ville, télécharger vos données, vous désabonner, supprimer votre compte.</li>
-            <li><strong>Par la <A href="/contact">page Contact</A></strong> pour toute autre demande, y compris l&apos;effacement d&apos;un message envoyé.</li>
+            <li><strong>Par la <A href="/contact">page Contact</A></strong>, y compris pour l&apos;effacement d&apos;un message envoyé.</li>
           </ul>
           <p>Vous pouvez aussi saisir la <A href="https://www.cnil.fr/fr/plaintes">CNIL</A>.</p>
         </Block>
 
         <Block id="securite" title="Sécurité">
-          <p>Tout passe en HTTPS. La base de données n&apos;est accessible qu&apos;au site. Votre lien de profil contient un jeton aléatoire : il fonctionne comme un mot de passe, ne le partagez pas. Si c&apos;est arrivé, créez-en un nouveau depuis votre profil.</p>
+          <p>Tout passe en HTTPS.</p>
         </Block>
       </div>
     </PageShell>

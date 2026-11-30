@@ -44,7 +44,7 @@ const DEROULES = [
       ["12 min", "Trois idées reçues", "Affirmation, vote, révélation, explication. 4 minutes chacune."],
       ["5 min", "Et en 2050 ?", "Par saison, avec la fourchette entre modèles climatiques."],
       ["3 min", "Le jumeau climatique", "Devinez la ville du monde qui a déjà votre climat de 2050."],
-      ["4 min", "Et maintenant ?", "Écrire à ses élus, recevoir le briefing, partager."],
+      ["4 min", "Et maintenant ?", "Écrire à ses élus, suivre sa ville, partager."],
     ],
   },
 ] as const

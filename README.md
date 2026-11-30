@@ -43,7 +43,7 @@ Les données climatiques sont précalculées dans `data/` ; la météo du jour e
 - **Tailwind CSS v4**, polices auto-hébergées (Bricolage Grotesque, DM Sans, JetBrains Mono)
 - **GSAP** (ScrollTrigger, SplitText, Flip, MotionPath, ScrambleText)
 - Cartes en SVG (style Liner) ; **Leaflet** pour la carte des anomalies thermiques
-- **Resend** (emails), **Neon** (abonnés), **Vercel** (hébergement)
+- **Resend** (formulaire de contact), **Vercel** (hébergement)
 
 ## Lancer en local
 
@@ -58,10 +58,8 @@ npm test
 
 | Variable | Usage |
 |----------|-------|
-| `RESEND_API_KEY` | Emails (contact, briefing) |
-| `RESEND_WEBHOOK_SECRET` | Facultatif : active la vérification de signature des webhooks Resend (`whsec_…`) |
-| `DATABASE_URL` | Base des abonnés (Neon) |
-| `CRON_SECRET`, `PUSH_SECRET`, `VAPID_*` | Tâches planifiées et notifications |
+| `RESEND_API_KEY` | Formulaire de contact |
+| `PUSH_SECRET`, `VAPID_*` | Notifications push |
 | `OPEN_METEO_API_KEY` | Facultatif : clé Open-Meteo payante (usage commercial ou quota dépassé) |
 
 ## Déploiement et données

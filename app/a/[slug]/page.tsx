@@ -258,7 +258,6 @@ export default async function CityPage({ params }: { params: Promise<{ slug: str
 
           <div className="flex flex-wrap gap-2">
             <ShareButton text={shareText} url={pageUrl} />
-            {isFR && <ButtonLink href="/notifications" variant="chaud">Recevoir le briefing <Arrow /></ButtonLink>}
           </div>
         </header>
 
@@ -427,9 +426,9 @@ export default async function CityPage({ params }: { params: Promise<{ slug: str
         )}
 
         {/* ── 10. Aller plus loin ── */}
-        <Section eyebrow="Aller plus loin" title={<>Comparer, suivre, <Hl tone="chaud">agir</Hl>.</>}>
+        <Section eyebrow="Aller plus loin" title={<>Comparer, <Hl tone="chaud">agir</Hl>.</>}>
           {isFR ? (
-            <div className="grid grid-cols-2 gap-2 sm:gap-3 lg:grid-cols-4">
+            <div className="grid grid-cols-2 gap-2 sm:gap-3 lg:grid-cols-3">
               <Card href={`/jumeaux?ville=${slug}`} tone="ink" className="flex flex-col gap-2 p-4 sm:gap-3 sm:p-6">
                 <Eyebrow className="hidden text-paper/70 sm:block">Jumeau 2050</Eyebrow>
                 <p className="font-display text-[17px] font-extrabold leading-tight sm:text-xl">Le climat de {city.name} en 2050 existe déjà ailleurs.</p>
@@ -439,11 +438,6 @@ export default async function CityPage({ params }: { params: Promise<{ slug: str
                 <Eyebrow className="hidden sm:block">Région</Eyebrow>
                 <p className="font-display text-[17px] font-extrabold leading-tight sm:text-xl">{city.region}, ville par ville.</p>
                 <span className="mt-auto inline-flex items-center gap-1 font-display text-[14px] font-bold sm:text-base">Voir la région <Arrow /></span>
-              </Card>
-              <Card href="/notifications" tone="signal" className="flex flex-col gap-2 p-4 sm:gap-3 sm:p-6">
-                <Eyebrow className="hidden sm:block">Briefing</Eyebrow>
-                <p className="font-display text-[17px] font-extrabold leading-tight sm:text-xl">L&apos;écart de {city.name}, chaque matin.</p>
-                <span className="mt-auto inline-flex items-center gap-1 font-display text-[14px] font-bold sm:text-base">S&apos;inscrire <Arrow /></span>
               </Card>
               <Card href="/citoyens" tone="outline" className="flex flex-col gap-2 p-4 sm:gap-3 sm:p-6">
                 <Eyebrow className="hidden sm:block">Agir</Eyebrow>

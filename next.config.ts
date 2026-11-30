@@ -16,6 +16,9 @@ const nextConfig: NextConfig = {
       { source: "/en/france", destination: "/", permanent: true },
       { source: "/alertes", destination: "/signaux", permanent: true },
       { source: "/feux", destination: "/signaux/anomalies-thermiques", permanent: true },
+      // Briefing par email arrêté (novembre 2026)
+      { source: "/notifications", destination: "/", permanent: true },
+      { source: "/profil/:path*", destination: "/", permanent: true },
       { source: "/explorer", destination: "/jumeaux", permanent: true },
       { source: "/jeu", destination: "/jumeaux/jeu", permanent: true },
     ]

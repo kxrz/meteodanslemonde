@@ -261,7 +261,7 @@ export function TwinSlide({ d, step }: { d: DeckData; step: number }) {
 export function ActSlide({ step }: { d: DeckData; step: number }) {
   const cards = [
     { href: "/citoyens", t: "Écrire à ses élus", s: "Un modèle de lettre, avec les chiffres de votre territoire." },
-    { href: "/notifications", t: "Recevoir le briefing", s: "L'écart de votre ville, chaque matin, en une phrase." },
+    { href: "/r", t: "Suivre sa ville", s: "L'écart du jour, la tendance et 2050, ville par ville." },
     { href: "/idees-recues", t: "Démonter une idée reçue", s: "Une carte à partager, une image story à poster." },
   ]
   return (

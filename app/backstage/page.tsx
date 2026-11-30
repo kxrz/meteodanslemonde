@@ -1,4 +1,3 @@
-import Link from "next/link"
 import { Metadata } from "next"
 import PageShell from "@/components/ui/PageShell"
 import Title from "@/components/ui/Title"
@@ -22,10 +21,6 @@ export const metadata: Metadata = {
   openGraph: { title: TITLE, description: DESCRIPTION, url: `${BASE}/backstage`, siteName: "cestchaud.fr", locale: "fr_FR", type: "article" },
 }
 
-function Code({ children }: { children: React.ReactNode }) {
-  return <code className="rounded bg-paper-deep px-1.5 py-0.5 font-mono text-[14px] text-ink">{children}</code>
-}
-
 function CodeBlock({ children }: { children: string }) {
   return (
     <pre className="mt-3 overflow-x-auto rounded-2xl bg-ink p-4 font-mono text-[13px] leading-relaxed text-signal">
@@ -41,14 +36,14 @@ const TOOLS = [
     tagline: "129 pages de villes. Chargement rapide. Zéro serveur à gérer.",
     body: (
       <>
-        La clé, c&apos;est l&apos;<strong>ISR (Incremental Static Regeneration)</strong>. Les pages de villes sont générées à l&apos;avance et rafraîchies automatiquement. La dernière ville chargée est aussi rapide que la première, sans payer un serveur allumé en permanence. Les tâches planifiées de l&apos;email quotidien sont natives dans Vercel : une ligne de configuration.
+        La clé, c&apos;est l&apos;<strong>ISR (Incremental Static Regeneration)</strong>. Les pages de villes sont générées à l&apos;avance et rafraîchies automatiquement. La dernière ville chargée est aussi rapide que la première, sans payer un serveur allumé en permanence. Les tâches planifiées sont natives dans Vercel : une ligne de configuration.
       </>
     ),
     code: `// Regénération automatique
 export const revalidate = 3600
 
-// Email quotidien via cron Vercel — vercel.json
-{ "crons": [{ "path": "/api/cron/daily-email", "schedule": "0 7 * * *" }] }`,
+// Tâche planifiée via cron Vercel — vercel.json
+{ "crons": [{ "path": "/api/push/send", "schedule": "0 7 * * *" }] }`,
   },
   {
     eyebrow: "Météo et données historiques",
@@ -100,8 +95,6 @@ const COSTS = [
   { composant: "Hébergement + tâches planifiées", service: "Vercel Hobby", cost: "Gratuit" },
   { composant: "Météo du jour + archive ERA5", service: "Open-Meteo", cost: "Gratuit" },
   { composant: "Détections satellite des incendies", service: "NASA FIRMS", cost: "Gratuit" },
-  { composant: "Base de données Postgres", service: "Neon (offre gratuite)", cost: "Gratuit" },
-  { composant: "Emails (moins de 3 000 par mois)", service: "Resend", cost: "Gratuit" },
   { composant: "Nom de domaine", service: "OVH", cost: "~10 €/an" },
 ]
 
@@ -115,8 +108,8 @@ const RETRO = [
     body: "62 villes françaises et 67 villes du monde dans une seule requête Open-Meteo : techniquement possible, mais fragile. Une API qui ne répond pas et c'est toute la page qui tombe. Deux requêtes distinctes, deux points de défaillance isolés.",
   },
   {
-    title: "Prévoir plusieurs villes par abonné dès le départ",
-    body: "Le modèle de départ : un abonné = une ville. Passer à une table d'abonnements séparée, pour suivre plusieurs villes, a coûté plusieurs heures de migration et de réécriture. Le vrai coût d'une mauvaise intuition initiale.",
+    title: "Tester la demande avant de construire le briefing",
+    body: "Un briefing par email complet : inscription, double confirmation, profil, plusieurs villes, désabonnement par ville. Des centaines de lignes, une base de données. Il a trouvé un seul lecteur régulier, et il a été arrêté en novembre 2026. Une simple liste d'attente aurait suffi pour le savoir.",
   },
 ]
 
@@ -130,7 +123,7 @@ export default function BackstagePage() {
             Les coulisses d&apos;un site <Hl tone="chaud">sur le climat</Hl>.
           </Title>
           <p className="max-w-2xl text-[18px] leading-snug text-ink-soft">
-            Cartes interactives, données satellite, email quotidien personnalisé, projections du GIEC à l&apos;échelle locale. Un développeur, un week-end de départ, des API gratuites. Coût total : moins de 10 € par an.
+            Cartes interactives, données satellite, projections du GIEC à l&apos;échelle locale. Un développeur, un week-end de départ, des API gratuites. Coût total : moins de 10 € par an.
           </p>
           <p className="w-fit rounded-full bg-signal px-5 py-2 font-display text-lg font-extrabold">Tout le monde peut le faire. Il faut juste l&apos;idée.</p>
         </header>
@@ -164,30 +157,6 @@ export default function BackstagePage() {
           </div>
         </Section>
 
-        <Section eyebrow="Les services" title={<>Une base, <Hl>un facteur</Hl>.</>}>
-          <div className="grid gap-4 md:grid-cols-2">
-            <Card className="flex flex-col gap-2">
-              <Eyebrow>Base de données</Eyebrow>
-              <h3 className="font-display text-xl font-extrabold">Neon · Postgres serverless</h3>
-              <p className="text-[16px] leading-relaxed text-ink-soft">
-                Abonnés, villes suivies, jetons de confirmation. Offre gratuite généreuse, compatible avec les fonctions serverless sans pool de connexions à gérer. Un piège classique : le client doit s&apos;initialiser à la demande, pas au chargement du module, sinon la compilation Next.js échoue.
-              </p>
-              <CodeBlock>{`// Initialisation paresseuse : seulement à l'exécution
-let _sql = null
-export function getSql() {
-  if (!_sql) _sql = neon(process.env.DATABASE_URL!)
-  return _sql
-}`}</CodeBlock>
-            </Card>
-            <Card className="flex flex-col gap-2">
-              <Eyebrow>Email</Eyebrow>
-              <h3 className="font-display text-xl font-extrabold">Resend · 3 000 emails par mois</h3>
-              <p className="text-[16px] leading-relaxed text-ink-soft">
-                API propre, SDK TypeScript bien typé. Les briefings partent par lots de 100 via <Code>resend.batch.send()</Code>. Parcours complet : inscription, double confirmation, briefings quotidiens, désabonnement depuis chaque email, par ville ou total. Le tout dans l&apos;offre gratuite.
-              </p>
-            </Card>
-          </div>
-        </Section>
 
         <Section eyebrow="Ce que ça coûte" title={<><Hl tone="chaud">10 €</Hl> par an.</>} intro="Le prix d'un bon café. Pour un service de données climatiques.">
           <Card tone="ink" className="p-2 sm:p-4">
@@ -217,20 +186,12 @@ export function getSql() {
           </ol>
         </Section>
 
-        <Section eyebrow="Responsabilités" title={<>RGPD : une contrainte <Hl>qui force la clarté</Hl>.</>}>
-          <Card className="flex flex-col gap-3 text-[16px] leading-relaxed text-ink-soft">
-            <p>
-              Collecter des adresses email impose de bien faire les choses : confirmation par lien avant tout envoi, désabonnement depuis chaque email, export et suppression du compte en un clic depuis le profil. La conformité n&apos;est pas un obstacle, c&apos;est une contrainte de conception.
-            </p>
-            <Link href="/confidentialite" className="w-fit font-semibold text-ink underline underline-offset-2">Politique de confidentialité</Link>
-          </Card>
-        </Section>
 
         <Card tone="ink" className="flex flex-col gap-4 p-6 sm:p-10">
           <Eyebrow className="text-paper/70">La leçon</Eyebrow>
           <Title size="xl" className="text-paper">Les données publiques sont une mine. <span className="text-signal">Le manque, c&apos;est l&apos;interface.</span></Title>
           <p className="max-w-3xl text-[17px] leading-relaxed text-paper/85">
-            L&apos;enjeu de ce genre de projet n&apos;est pas technique. Il est éditorial : transformer des données brutes en quelque chose qu&apos;on lit dans son email le matin, qu&apos;on comprend en dix secondes, et qui aide à mieux décider.
+            L&apos;enjeu de ce genre de projet n&apos;est pas technique. Il est éditorial : transformer des données brutes en quelque chose qu&apos;on lit le matin, qu&apos;on comprend en dix secondes, et qui aide à mieux décider.
           </p>
           <p className="max-w-3xl text-[17px] leading-relaxed text-paper/85">
             La technique, n&apos;importe quel développeur web peut la maîtriser en un week-end. Ce qui est rare, c&apos;est l&apos;idée de faire le pont, et la volonté de le faire simplement.
@@ -238,10 +199,10 @@ export function getSql() {
         </Card>
 
         <div className="flex flex-wrap items-center justify-between gap-4">
-          <p className="text-[14px] text-mute">Open-Meteo · ERA5 · CMIP6 · NASA FIRMS · Neon · Resend · Vercel</p>
+          <p className="text-[14px] text-mute">Open-Meteo · ERA5 · CMIP6 · NASA FIRMS · Vercel</p>
           <div className="flex flex-wrap gap-3">
             <ButtonLink href="/a-propos" variant="ghost">La méthode</ButtonLink>
-            <ButtonLink href="/notifications" variant="chaud" className="group">Recevoir le briefing <Arrow /></ButtonLink>
+            <ButtonLink href="/" variant="chaud" className="group">Voir l&apos;écart du jour <Arrow /></ButtonLink>
           </div>
         </div>
       </div>

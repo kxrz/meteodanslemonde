@@ -274,11 +274,10 @@ export default async function Home() {
         <Section>
           <div className="flex flex-col items-start justify-between gap-4 rounded-[var(--radius-card)] bg-paper-deep p-6 sm:flex-row sm:items-center">
             <div>
-              <p className="font-display text-xl font-extrabold">L&apos;écart de votre ville, chaque matin.</p>
-              <p className="text-[15px] text-ink-soft">Un email court, factuel, sans publicité. Désinscription en un clic.</p>
+              <p className="font-display text-xl font-extrabold">L&apos;écart du jour, à faire circuler.</p>
+              <p className="text-[15px] text-ink-soft">Un lien ou une image story, sans publicité.</p>
             </div>
             <div className="flex flex-wrap gap-2">
-              <ButtonLink href="/notifications" variant="chaud">Recevoir le briefing</ButtonLink>
               <ShareButton text={shareText} url="https://www.cestchaud.fr" />
             </div>
           </div>
