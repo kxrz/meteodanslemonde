@@ -6,13 +6,13 @@ export default function robots(): MetadataRoute.Robots {
       {
         userAgent: "*",
         allow: "/",
-        disallow: ["/api/", "/admin/", "/profil"],
+        disallow: ["/api/"],
       },
       // Crawlers IA — accès explicite au contenu public + llms.txt
       {
         userAgent: ["GPTBot", "ClaudeBot", "PerplexityBot", "Googlebot-Extended", "anthropic-ai", "cohere-ai"],
         allow: ["/", "/llms.txt", "/llms-full.txt"],
-        disallow: ["/api/", "/admin/", "/profil"],
+        disallow: ["/api/"],
       },
     ],
     sitemap: "https://www.cestchaud.fr/sitemap.xml",

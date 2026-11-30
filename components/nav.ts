@@ -16,7 +16,6 @@ export const NAV_MAIN: NavItem[] = [
 
 export const NAV_MORE: NavItem[] = [
   { href: "/terrain", label: "Vues d'en haut", desc: "Avant / après par satellite" },
-  { href: "/notifications", label: "Briefing quotidien", desc: "L'écart de votre ville chaque matin" },
   { href: "/citoyens", label: "Écrire à mes élus", desc: "Un modèle de lettre sourcé" },
   { href: "/a-propos", label: "Méthode et sources", desc: "D'où viennent les chiffres" },
   { href: "/brand", label: "Marque", desc: "Logo, couleurs, composants" },

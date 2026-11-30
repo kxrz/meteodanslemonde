@@ -6,8 +6,7 @@
    GitHub → onglet *Actions* → workflow « Frost normals » → *Run workflow* sur `main`.
    Il écrit `data/frost-normals.json` et le commite. Tant qu'il n'a pas tourné, `/signaux`, les fiches ville et les idées reçues affichent les nuits de gel observées avec la mention « normale en cours de calcul ».
 2. **Relancer le relevé des extrêmes** pour obtenir le vrai minimum de l'année (`minTempLow`) : workflow « Daily year extremes » → *Run workflow* (sinon il tournera seul le lendemain à 5 h 30 UTC).
-3. **Plus tard, facultatif : signer le webhook Resend.** Resend → Webhooks → l'endpoint `https://www.cestchaud.fr/api/webhooks/resend` → copier le *Signing secret* (`whsec_…`) dans Vercel, variable `RESEND_WEBHOOK_SECRET`, puis redéployer. Tant que la variable est absente, le webhook fonctionne sans vérification (comme avant la v2) : quelqu'un qui connaît l'URL pourrait simuler une désinscription. Dès qu'elle est présente, les requêtes non signées sont refusées.
-4. Vérifier la page d'accueil, une fiche ville, `/signaux`, `/idees-recues`, `/jumeaux` sur téléphone.
+3. Vérifier la page d'accueil, une fiche ville, `/signaux`, `/idees-recues`, `/jumeaux` sur téléphone.
 
 ## Si Open-Meteo devient payant (usage commercial ou quota dépassé)
 
@@ -31,5 +30,4 @@ Pour vérifier : `npx vitest run __tests__/open-meteo.test.ts`.
 |---|---|---|
 | NASA FIRMS (anomalies thermiques) | aucune | fichier CSV public. Si un jour il faut passer par l'API FIRMS : clé « MAP_KEY » gratuite, à mettre dans `NASA_FIRMS_KEY` et à brancher dans `lib/fire-data.ts`. |
 | geo.api.gouv.fr (recherche de commune) | aucune | si le service ne répond pas, la recherche se replie sur les 62 villes suivies. |
-| Resend (emails) | `RESEND_API_KEY` | déjà en place. |
-| Neon (abonnés) | `DATABASE_URL` | déjà en place. |
+| Resend (formulaire de contact) | `RESEND_API_KEY` | déjà en place. |
