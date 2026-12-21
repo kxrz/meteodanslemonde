@@ -6,7 +6,7 @@
     "min_date": "2026-01-03",
     "minTempLow": -3.5,
     "minTempLowDate": "2026-11-27",
-    "updated_at": "2026-12-20T10:57:27.810Z"
+    "updated_at": "2026-12-21T13:19:25.071Z"
   },
   "paris": {
     "max": 43,
@@ -15,7 +15,7 @@
     "min_date": "2026-01-05",
     "minTempLow": -5.7,
     "minTempLowDate": "2026-01-06",
-    "updated_at": "2026-12-20T10:57:30.130Z"
+    "updated_at": "2026-12-21T13:19:27.200Z"
   },
   "marseille": {
     "max": 38,
@@ -24,7 +24,7 @@
     "min_date": "2026-01-06",
     "minTempLow": -1.5,
     "minTempLowDate": "2026-01-07",
-    "updated_at": "2026-12-20T10:57:32.480Z"
+    "updated_at": "2026-12-21T13:19:29.332Z"
   },
   "bordeaux": {
     "max": 43,
@@ -33,7 +33,7 @@
     "min_date": "2026-01-01",
     "minTempLow": -5.9,
     "minTempLowDate": "2026-01-05",
-    "updated_at": "2026-12-20T10:57:34.667Z"
+    "updated_at": "2026-12-21T13:19:31.496Z"
   },
   "lyon": {
     "max": 40,
@@ -42,7 +42,7 @@
     "min_date": "2026-01-06",
     "minTempLow": -6.6,
     "minTempLowDate": "2026-01-01",
-    "updated_at": "2026-12-20T10:57:36.953Z"
+    "updated_at": "2026-12-21T13:19:33.632Z"
   },
   "nantes": {
     "max": 43,
@@ -51,7 +51,7 @@
     "min_date": "2026-01-06",
     "minTempLow": -6.1,
     "minTempLowDate": "2026-01-06",
-    "updated_at": "2026-12-20T10:57:39.184Z"
+    "updated_at": "2026-12-21T13:19:35.767Z"
   },
   "strasbourg": {
     "max": 41,
@@ -60,7 +60,7 @@
     "min_date": "2026-01-06",
     "minTempLow": -6.9,
     "minTempLowDate": "2026-01-05",
-    "updated_at": "2026-12-20T10:57:41.374Z"
+    "updated_at": "2026-12-21T13:19:37.902Z"
   },
   "toulouse": {
     "max": 41,
@@ -69,7 +69,7 @@
     "min_date": "2026-01-05",
     "minTempLow": -8.1,
     "minTempLowDate": "2026-01-06",
-    "updated_at": "2026-12-20T10:57:43.559Z"
+    "updated_at": "2026-12-21T13:19:40.030Z"
   },
   "nice": {
     "max": 39,
@@ -78,7 +78,7 @@
     "min_date": "2026-01-07",
     "minTempLow": 1.1,
     "minTempLowDate": "2026-01-07",
-    "updated_at": "2026-12-20T10:57:46.129Z"
+    "updated_at": "2026-12-21T13:19:42.162Z"
   },
   "montpellier": {
     "max": 40,
@@ -87,7 +87,7 @@
     "min_date": "2026-01-04",
     "minTempLow": -4,
     "minTempLowDate": "2026-01-07",
-    "updated_at": "2026-12-20T10:57:48.408Z"
+    "updated_at": "2026-12-21T13:19:44.293Z"
   },
   "rennes": {
     "max": 43,
@@ -96,7 +96,7 @@
     "min_date": "2026-01-05",
     "minTempLow": -5.5,
     "minTempLowDate": "2026-01-06",
-    "updated_at": "2026-12-20T10:57:51.018Z"
+    "updated_at": "2026-12-21T13:19:46.427Z"
   },
   "grenoble": {
     "max": 40,
@@ -105,7 +105,7 @@
     "min_date": "2026-01-06",
     "minTempLow": -9.9,
     "minTempLowDate": "2026-01-06",
-    "updated_at": "2026-12-20T10:57:53.257Z"
+    "updated_at": "2026-12-21T13:19:48.556Z"
   },
   "dijon": {
     "max": 38,
@@ -114,7 +114,7 @@
     "min_date": "2026-01-07",
     "minTempLow": -6.2,
     "minTempLowDate": "2026-01-05",
-    "updated_at": "2026-12-20T10:57:55.588Z"
+    "updated_at": "2026-12-21T13:19:50.692Z"
   },
   "angers": {
     "max": 43,
@@ -123,7 +123,7 @@
     "min_date": "2026-01-06",
     "minTempLow": -5.6,
     "minTempLowDate": "2026-01-04",
-    "updated_at": "2026-12-20T10:57:57.814Z"
+    "updated_at": "2026-12-21T13:19:52.826Z"
   },
   "reims": {
     "max": 41,
@@ -132,7 +132,7 @@
     "min_date": "2026-01-05",
     "minTempLow": -5.4,
     "minTempLowDate": "2026-01-06",
-    "updated_at": "2026-12-20T10:58:00.002Z"
+    "updated_at": "2026-12-21T13:19:54.957Z"
   },
   "le-mans": {
     "max": 42,
@@ -141,7 +141,7 @@
     "min_date": "2026-01-01",
     "minTempLow": -6.8,
     "minTempLowDate": "2026-01-06",
-    "updated_at": "2026-12-20T10:58:02.343Z"
+    "updated_at": "2026-12-21T13:19:57.090Z"
   },
   "amiens": {
     "max": 41,
@@ -150,7 +150,7 @@
     "min_date": "2026-01-03",
     "minTempLow": -7.2,
     "minTempLowDate": "2026-01-06",
-    "updated_at": "2026-12-20T10:58:04.527Z"
+    "updated_at": "2026-12-21T13:19:59.338Z"
   },
   "caen": {
     "max": 41,
@@ -159,7 +159,7 @@
     "min_date": "2026-01-05",
     "minTempLow": -2.7,
     "minTempLowDate": "2026-01-06",
-    "updated_at": "2026-12-20T10:58:07.241Z"
+    "updated_at": "2026-12-21T13:20:01.466Z"
   },
   "clermont": {
     "max": 38,
@@ -168,7 +168,7 @@
     "min_date": "2026-01-06",
     "minTempLow": -6.8,
     "minTempLowDate": "2026-01-06",
-    "updated_at": "2026-12-20T10:58:09.428Z"
+    "updated_at": "2026-12-21T13:20:03.602Z"
   },
   "tours": {
     "max": 42,
@@ -177,7 +177,7 @@
     "min_date": "2026-01-05",
     "minTempLow": -5.6,
     "minTempLowDate": "2026-01-04",
-    "updated_at": "2026-12-20T10:58:11.706Z"
+    "updated_at": "2026-12-21T13:20:05.743Z"
   },
   "metz": {
     "max": 40,
@@ -186,7 +186,7 @@
     "min_date": "2026-01-03",
     "minTempLow": -6.6,
     "minTempLowDate": "2026-01-04",
-    "updated_at": "2026-12-20T10:58:14.163Z"
+    "updated_at": "2026-12-21T13:20:08.254Z"
   },
   "brest": {
     "max": 42,
@@ -195,7 +195,7 @@
     "min_date": "2026-01-09",
     "minTempLow": -0.8,
     "minTempLowDate": "2026-01-01",
-    "updated_at": "2026-12-20T10:58:16.356Z"
+    "updated_at": "2026-12-21T13:20:10.392Z"
   },
   "orleans": {
     "max": 42,
@@ -204,7 +204,7 @@
     "min_date": "2026-01-05",
     "minTempLow": -6.6,
     "minTempLowDate": "2026-01-01",
-    "updated_at": "2026-12-20T10:58:18.544Z"
+    "updated_at": "2026-12-21T13:20:12.522Z"
   },
   "rouen": {
     "max": 41,
@@ -213,7 +213,7 @@
     "min_date": "2026-01-05",
     "minTempLow": -7.1,
     "minTempLowDate": "2026-01-06",
-    "updated_at": "2026-12-20T10:58:20.733Z"
+    "updated_at": "2026-12-21T13:20:14.670Z"
   },
   "limoges": {
     "max": 42,
@@ -222,7 +222,7 @@
     "min_date": "2026-01-04",
     "minTempLow": -8,
     "minTempLowDate": "2026-01-07",
-    "updated_at": "2026-12-20T10:58:22.983Z"
+    "updated_at": "2026-12-21T13:20:16.799Z"
   },
   "poitiers": {
     "max": 42,
@@ -231,7 +231,7 @@
     "min_date": "2026-01-04",
     "minTempLow": -6.3,
     "minTempLowDate": "2026-01-01",
-    "updated_at": "2026-12-20T10:58:25.255Z"
+    "updated_at": "2026-12-21T13:20:18.982Z"
   },
   "pau": {
     "max": 42,
@@ -240,7 +240,7 @@
     "min_date": "2026-01-05",
     "minTempLow": -6.5,
     "minTempLowDate": "2026-01-07",
-    "updated_at": "2026-12-20T10:58:27.711Z"
+    "updated_at": "2026-12-21T13:20:21.135Z"
   },
   "bayonne": {
     "max": 46,
@@ -249,7 +249,7 @@
     "min_date": "2026-01-05",
     "minTempLow": -5.5,
     "minTempLowDate": "2026-01-05",
-    "updated_at": "2026-12-20T10:58:29.952Z"
+    "updated_at": "2026-12-21T13:20:23.328Z"
   },
   "perpignan": {
     "max": 38,
@@ -258,7 +258,7 @@
     "min_date": "2026-01-05",
     "minTempLow": -0.8,
     "minTempLowDate": "2026-01-02",
-    "updated_at": "2026-12-20T10:58:32.138Z"
+    "updated_at": "2026-12-21T13:20:25.710Z"
   },
   "toulon": {
     "max": 39,
@@ -267,7 +267,7 @@
     "min_date": "2026-01-07",
     "minTempLow": 0.4,
     "minTempLowDate": "2026-01-06",
-    "updated_at": "2026-12-20T10:58:34.443Z"
+    "updated_at": "2026-12-21T13:20:27.894Z"
   },
   "ajaccio": {
     "max": 44,
@@ -276,7 +276,7 @@
     "min_date": "2026-01-07",
     "minTempLow": -0.8,
     "minTempLowDate": "2026-01-11",
-    "updated_at": "2026-12-20T10:58:36.633Z"
+    "updated_at": "2026-12-21T13:20:30.390Z"
   },
   "bastia": {
     "max": 43,
@@ -285,7 +285,7 @@
     "min_date": "2026-01-07",
     "minTempLow": 1.9,
     "minTempLowDate": "2026-01-08",
-    "updated_at": "2026-12-20T10:58:38.906Z"
+    "updated_at": "2026-12-21T13:20:32.557Z"
   },
   "la-rochelle": {
     "max": 42,
@@ -294,7 +294,7 @@
     "min_date": "2026-01-06",
     "minTempLow": -4.5,
     "minTempLowDate": "2026-01-06",
-    "updated_at": "2026-12-20T10:58:41.500Z"
+    "updated_at": "2026-12-21T13:20:34.889Z"
   },
   "valence": {
     "max": 41,
@@ -303,7 +303,7 @@
     "min_date": "2026-01-06",
     "minTempLow": -4.9,
     "minTempLowDate": "2026-01-01",
-    "updated_at": "2026-12-20T10:58:43.693Z"
+    "updated_at": "2026-12-21T13:20:37.419Z"
   },
   "besancon": {
     "max": 39,
@@ -312,7 +312,7 @@
     "min_date": "2026-01-06",
     "minTempLow": -9.2,
     "minTempLowDate": "2026-01-06",
-    "updated_at": "2026-12-20T10:58:45.879Z"
+    "updated_at": "2026-12-21T13:20:39.556Z"
   },
   "nimes": {
     "max": 41,
@@ -321,7 +321,7 @@
     "min_date": "2026-01-04",
     "minTempLow": -2.7,
     "minTempLowDate": "2026-01-02",
-    "updated_at": "2026-12-20T10:58:48.067Z"
+    "updated_at": "2026-12-21T13:20:41.685Z"
   },
   "le-havre": {
     "max": 39,
@@ -330,7 +330,7 @@
     "min_date": "2026-01-05",
     "minTempLow": -1.9,
     "minTempLowDate": "2026-01-06",
-    "updated_at": "2026-12-20T10:58:50.566Z"
+    "updated_at": "2026-12-21T13:20:43.837Z"
   },
   "cherbourg": {
     "max": 41,
@@ -339,7 +339,7 @@
     "min_date": "2026-01-05",
     "minTempLow": -0.5,
     "minTempLowDate": "2026-01-06",
-    "updated_at": "2026-12-20T10:58:53.035Z"
+    "updated_at": "2026-12-21T13:20:45.976Z"
   },
   "lorient": {
     "max": 42,
@@ -348,7 +348,7 @@
     "min_date": "2026-01-01",
     "minTempLow": -2.6,
     "minTempLowDate": "2026-01-01",
-    "updated_at": "2026-12-20T10:58:55.337Z"
+    "updated_at": "2026-12-21T13:20:48.109Z"
   },
   "vannes": {
     "max": 43,
@@ -357,7 +357,7 @@
     "min_date": "2026-01-06",
     "minTempLow": -5.4,
     "minTempLowDate": "2026-01-06",
-    "updated_at": "2026-12-20T10:58:57.724Z"
+    "updated_at": "2026-12-21T13:20:50.240Z"
   },
   "quimper": {
     "max": 43,
@@ -366,7 +366,7 @@
     "min_date": "2026-01-05",
     "minTempLow": -3.2,
     "minTempLowDate": "2026-01-01",
-    "updated_at": "2026-12-20T10:59:00.486Z"
+    "updated_at": "2026-12-21T13:20:54.625Z"
   },
   "saint-malo": {
     "max": 36,
@@ -375,7 +375,7 @@
     "min_date": "2026-01-05",
     "minTempLow": 1,
     "minTempLowDate": "2026-01-01",
-    "updated_at": "2026-12-20T10:59:03.116Z"
+    "updated_at": "2026-12-21T13:20:56.795Z"
   },
   "dunkerque": {
     "max": 37,
@@ -384,7 +384,7 @@
     "min_date": "2026-01-03",
     "minTempLow": -3.4,
     "minTempLowDate": "2026-11-27",
-    "updated_at": "2026-12-20T10:59:05.530Z"
+    "updated_at": "2026-12-21T13:20:59.184Z"
   },
   "valenciennes": {
     "max": 39,
@@ -393,7 +393,7 @@
     "min_date": "2026-01-05",
     "minTempLow": -4.2,
     "minTempLowDate": "2026-01-06",
-    "updated_at": "2026-12-20T10:59:07.900Z"
+    "updated_at": "2026-12-21T13:21:01.318Z"
   },
   "calais": {
     "max": 35,
@@ -402,7 +402,7 @@
     "min_date": "2026-01-03",
     "minTempLow": -3.6,
     "minTempLowDate": "2026-11-27",
-    "updated_at": "2026-12-20T10:59:10.182Z"
+    "updated_at": "2026-12-21T13:21:03.449Z"
   },
   "arras": {
     "max": 39,
@@ -411,7 +411,7 @@
     "min_date": "2026-01-03",
     "minTempLow": -3.7,
     "minTempLowDate": "2026-11-27",
-    "updated_at": "2026-12-20T10:59:12.441Z"
+    "updated_at": "2026-12-21T13:21:05.786Z"
   },
   "nancy": {
     "max": 39,
@@ -420,7 +420,7 @@
     "min_date": "2026-01-07",
     "minTempLow": -7.5,
     "minTempLowDate": "2026-01-05",
-    "updated_at": "2026-12-20T10:59:14.630Z"
+    "updated_at": "2026-12-21T13:21:07.917Z"
   },
   "mulhouse": {
     "max": 41,
@@ -429,7 +429,7 @@
     "min_date": "2026-01-06",
     "minTempLow": -9,
     "minTempLowDate": "2026-01-06",
-    "updated_at": "2026-12-20T10:59:16.922Z"
+    "updated_at": "2026-12-21T13:21:10.068Z"
   },
   "troyes": {
     "max": 41,
@@ -438,7 +438,7 @@
     "min_date": "2026-01-05",
     "minTempLow": -6,
     "minTempLowDate": "2026-01-01",
-    "updated_at": "2026-12-20T10:59:19.112Z"
+    "updated_at": "2026-12-21T13:21:12.211Z"
   },
   "aix-en-provence": {
     "max": 41,
@@ -447,7 +447,7 @@
     "min_date": "2026-01-07",
     "minTempLow": -5.2,
     "minTempLowDate": "2026-01-06",
-    "updated_at": "2026-12-20T10:59:21.297Z"
+    "updated_at": "2026-12-21T13:21:14.345Z"
   },
   "avignon": {
     "max": 40,
@@ -456,7 +456,7 @@
     "min_date": "2026-01-06",
     "minTempLow": -2.8,
     "minTempLowDate": "2026-01-01",
-    "updated_at": "2026-12-20T10:59:23.487Z"
+    "updated_at": "2026-12-21T13:21:16.484Z"
   },
   "saint-etienne": {
     "max": 39,
@@ -465,7 +465,7 @@
     "min_date": "2026-01-06",
     "minTempLow": -7.6,
     "minTempLowDate": "2026-01-06",
-    "updated_at": "2026-12-20T10:59:25.678Z"
+    "updated_at": "2026-12-21T13:21:18.625Z"
   },
   "annecy": {
     "max": 38,
@@ -474,7 +474,7 @@
     "min_date": "2026-01-05",
     "minTempLow": -6.3,
     "minTempLowDate": "2026-01-06",
-    "updated_at": "2026-12-20T10:59:27.871Z"
+    "updated_at": "2026-12-21T13:21:20.757Z"
   },
   "chamonix": {
     "max": 32,
@@ -483,7 +483,7 @@
     "min_date": "2026-01-06",
     "minTempLow": -16.6,
     "minTempLowDate": "2026-01-07",
-    "updated_at": "2026-12-20T10:59:30.057Z"
+    "updated_at": "2026-12-21T13:21:22.890Z"
   },
   "chambery": {
     "max": 40,
@@ -492,7 +492,7 @@
     "min_date": "2026-01-06",
     "minTempLow": -8.8,
     "minTempLowDate": "2026-01-06",
-    "updated_at": "2026-12-20T10:59:32.251Z"
+    "updated_at": "2026-12-21T13:21:25.018Z"
   },
   "chartres": {
     "max": 41,
@@ -501,7 +501,7 @@
     "min_date": "2026-01-05",
     "minTempLow": -7.3,
     "minTempLowDate": "2026-01-06",
-    "updated_at": "2026-12-20T10:59:34.747Z"
+    "updated_at": "2026-12-21T13:21:27.180Z"
   },
   "bourges": {
     "max": 40,
@@ -510,7 +510,7 @@
     "min_date": "2026-01-05",
     "minTempLow": -6.7,
     "minTempLowDate": "2026-01-01",
-    "updated_at": "2026-12-20T10:59:36.945Z"
+    "updated_at": "2026-12-21T13:21:29.382Z"
   },
   "albi": {
     "max": 42,
@@ -519,7 +519,7 @@
     "min_date": "2026-01-05",
     "minTempLow": -7.6,
     "minTempLowDate": "2026-01-07",
-    "updated_at": "2026-12-20T10:59:39.231Z"
+    "updated_at": "2026-12-21T13:21:31.519Z"
   },
   "montauban": {
     "max": 41,
@@ -528,7 +528,7 @@
     "min_date": "2026-01-05",
     "minTempLow": -8.1,
     "minTempLowDate": "2026-01-06",
-    "updated_at": "2026-12-20T10:59:41.793Z"
+    "updated_at": "2026-12-21T13:21:33.692Z"
   },
   "la-roche-sur-yon": {
     "max": 42,
@@ -537,7 +537,7 @@
     "min_date": "2026-01-06",
     "minTempLow": -5.8,
     "minTempLowDate": "2026-01-07",
-    "updated_at": "2026-12-20T10:59:44.580Z"
+    "updated_at": "2026-12-21T13:21:35.991Z"
   },
   "chalon-sur-saone": {
     "max": 40,
@@ -546,7 +546,7 @@
     "min_date": "2026-01-05",
     "minTempLow": -7.3,
     "minTempLowDate": "2026-01-01",
-    "updated_at": "2026-12-20T10:59:46.767Z"
+    "updated_at": "2026-12-21T13:21:38.135Z"
   },
   "belfort": {
     "max": 39,
@@ -555,6 +555,6 @@
     "min_date": "2026-01-05",
     "minTempLow": -10.1,
     "minTempLowDate": "2026-01-05",
-    "updated_at": "2026-12-20T10:59:48.954Z"
+    "updated_at": "2026-12-21T13:21:40.267Z"
   }
 }
